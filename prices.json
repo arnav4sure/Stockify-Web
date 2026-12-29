@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 10:21 UTC",
+  "updatedAt": "2026-12-29 18:12 UTC",
   "quotes": {
     "HDFCBANK.NS": {
       "price": 850.75,
@@ -18,7 +18,7 @@
     },
     "ITC.NS": {
       "price": 298.05,
-      "high52": 404.8,
+      "high52": 403.75,
       "low52": 252.8
     },
     "NIFTYBEES.NS": {
@@ -47,7 +47,7 @@
       "low52": 244.45
     },
     "^BSESN": {
-      "price": 82249.82,
+      "price": 81906.22,
       "high52": 85883.5,
       "low52": 71292.88
     },
