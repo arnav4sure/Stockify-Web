@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-30 17:52 UTC",
+  "updatedAt": "2026-12-31 10:03 UTC",
   "quotes": {
     "HDFCBANK.NS": {
-      "price": 831.8,
+      "price": 846.2,
       "high52": 1006.4,
       "low52": 669.2
     },
     "RELIANCE.NS": {
-      "price": 1220.7,
+      "price": 1227.0,
       "high52": 1611.8,
       "low52": 1152.2
     },
     "TCS.NS": {
-      "price": 2432.4,
+      "price": 2515.0,
       "high52": 3350.0,
       "low52": 1976.8
     },
     "ITC.NS": {
-      "price": 293.1,
+      "price": 296.1,
       "high52": 403.75,
       "low52": 252.8
     },
     "NIFTYBEES.NS": {
-      "price": 285.99,
+      "price": 288.3,
       "high52": 298.99,
       "low52": 251.7
     },
     "INFY.NS": {
-      "price": 1088.0,
+      "price": 1086.9,
       "high52": 1728.0,
       "low52": 980.4
     },
     "SUNPHARMA.NS": {
-      "price": 2206.2,
-      "high52": 2206.2,
+      "price": 2139.3,
+      "high52": 2182.2,
       "low52": 1583.7
     },
     "TMCV.NS": {
-      "price": 382.2,
+      "price": 388.1,
       "high52": 509.0,
       "low52": 357.05
     },
     "TMPV.NS": {
-      "price": 249.45,
+      "price": 245.3,
       "high52": 408.0,
-      "low52": 240.95
+      "low52": 241.8
     },
     "^BSESN": {
-      "price": 81642.69,
+      "price": 82083.99,
       "high52": 85883.5,
       "low52": 71292.88
     },
     "^NSEI": {
-      "price": 25078.65,
+      "price": 25260.4,
       "high52": 26373.2,
       "low52": 22179.9
     }
